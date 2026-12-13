@@ -1,13 +1,16 @@
 import 'dart:developer';
 import 'package:dio/dio.dart';
 import 'package:store_app/model/store_model.dart';
+import 'package:store_app/services/endpoints.dart';
+
+import 'dio_service.dart';
 
 class ProductServices {
-  static final Dio dio = Dio();
+  static final DioService _dioService = DioService();
 
   static Future<List<Product>> getProducts() async {
     try {
-      Response response = await dio.get('https://fakestoreapi.com/products');
+      final response = await _dioService.getData(endpoint: Endpoints.products);
       List<Product> products = (response.data as List)
           .map((product) => Product.fromJson(product))
           .toList();
