@@ -1,14 +1,14 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CategoryNavBar extends StatelessWidget {
   final Function(String) onCategorySelected;
   final String categorySelected;
 
-  CategoryNavBar({
-    Key? key,
+  const CategoryNavBar({
+    super.key,
     required this.onCategorySelected,
     required this.categorySelected,
-  }) : super(key: key);
+  });
 
   Widget _buildCategoryItem(String category) {
     bool isSelected = categorySelected == category;

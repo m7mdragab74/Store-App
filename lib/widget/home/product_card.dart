@@ -1,11 +1,11 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:store_app/model/store_model.dart';
 import 'package:store_app/statemanagement/favorite_provider.dart';
 import 'package:store_app/views/details_page.dart';
 
 class ProductCard extends StatefulWidget {
-  ProductCard({super.key, required this.productModel, required this.username});
+  const ProductCard({super.key, required this.productModel, required this.username});
   final Product productModel;
   final String username;
 
@@ -106,7 +106,7 @@ class _ProductCardState extends State<ProductCard> {
               ],
             ),
             Padding(
-              padding: EdgeInsets.all(5),
+              padding: const EdgeInsets.all(5),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [

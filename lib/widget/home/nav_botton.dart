@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_nav_bar/google_nav_bar.dart';
 import 'package:store_app/views/fav_page.dart';
 import 'package:store_app/views/home_page.dart';
@@ -33,7 +33,7 @@ class _CustomButtomNavBarState extends State<CustomButtomNavBar> {
           decoration: BoxDecoration(
             color: const Color(0xFF1A1D20), // Dark color for background
             boxShadow: [
-              BoxShadow(blurRadius: 20, color: Colors.grey.withOpacity(.1)),
+              BoxShadow(blurRadius: 20, color: Colors.grey.withValues(alpha: .1)),
             ],
           ),
           child: SafeArea(

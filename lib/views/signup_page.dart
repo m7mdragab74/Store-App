@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:store_app/services/userservice.dart';
 import 'package:store_app/views/Login_Page.dart';
 import 'package:store_app/widget/signIn&signUp/Textfield.dart';
@@ -49,7 +49,7 @@ class _SignupPageState extends State<SignupPage> {
         ScaffoldMessenger.of(context)
             .showSnackBar(const SnackBar(content: Text("Successful sign up!")));
         Navigator.push(context, MaterialPageRoute(builder: (context) {
-          return Login();
+          return const Login();
         }));
       } catch (e) {
         ScaffoldMessenger.of(context)
@@ -156,7 +156,7 @@ class _SignupPageState extends State<SignupPage> {
               child: MaterialButton(
                 padding:
                     const EdgeInsets.symmetric(horizontal: 50, vertical: 10),
-                color: Color(0xFF2f3d4e).withOpacity(.5),
+                color: const Color(0xFF2f3d4e).withValues(alpha: .5),
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(20),
                 ),

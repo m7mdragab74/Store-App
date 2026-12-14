@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:store_app/model/store_model.dart';
 import 'package:store_app/statemanagement/favorite_provider.dart';
@@ -62,7 +62,7 @@ class _DetailsPageState extends State<DetailsPage> {
       body: Column(
         children: [
           Padding(
-            padding: EdgeInsets.symmetric(horizontal: 20),
+            padding: const EdgeInsets.symmetric(horizontal: 20),
             child: Image.network(
               widget.productModel.image,
               width: double.infinity,

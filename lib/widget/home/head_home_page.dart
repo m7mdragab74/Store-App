@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 import 'package:store_app/statemanagement/cart_provider.dart';
-import 'package:store_app/views/cart.dart';
+import 'package:store_app/cart/cart.dart';
 
 class HeadHomePage extends StatefulWidget {
   const HeadHomePage({super.key, required this.username});

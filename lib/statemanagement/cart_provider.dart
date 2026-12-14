@@ -1,10 +1,10 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:store_app/database/store_database.dart';
 
 class CartProvider with ChangeNotifier {
   final DatabaseHelper _dbHelper = DatabaseHelper();
   List<Map<String, dynamic>> _cartProducts = [];
-  bool _isCarted = false;
+  final bool _isCarted = false;
 
   List<Map<String, dynamic>> get cartProducts => _cartProducts;
   bool get isCarted => _isCarted;
